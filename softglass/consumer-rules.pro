@@ -1,0 +1,1 @@
+-keep class btm.m.softglass.** { *; }
