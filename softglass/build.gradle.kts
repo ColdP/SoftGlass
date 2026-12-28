@@ -86,8 +86,8 @@ afterEvaluate {
 
                     developers {
                         developer {
-                            id.set("ColdP")
-                            name.set("ColdP")
+                            id.set("btm_m")
+                            name.set("btm_m")
                             email.set("coldp@foxmail.com")
                         }
                     }
